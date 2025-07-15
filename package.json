@@ -27,6 +27,8 @@
   "main": "index.js",
   "files": [
     "dist",
+    "!dist/tests",
+    "eslint.config.publish.mjs",
     "index.js",
     "README.md",
     "LICENSE"

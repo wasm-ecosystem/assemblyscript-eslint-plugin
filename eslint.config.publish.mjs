@@ -2,12 +2,11 @@
 import tsParser from "@typescript-eslint/parser";
 import tseslint from "typescript-eslint";
 // Import the local plugin using ES Module syntax
-import localPlugin from "../index.js"; // Assumes index.js is the entry point
+import localPlugin from "./index.js"; // Assumes index.js is the entry point
 import { dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 // Sample configuration file for the rule
-// ! This configuration file is provided as example and path needs to be modified before use (check path in the code below).
 // Usage:
 // npx eslint --config "$CONFIG_FILE" "${TARGET_DIR}/**/*.ts"
 

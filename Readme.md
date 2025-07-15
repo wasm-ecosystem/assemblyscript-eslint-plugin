@@ -29,7 +29,7 @@ Optimizes code for better WebAssembly performance:
 
 ## Configuration
 
-See `sample_config/sample_eslint.config.mjs` for a detailed example of how to configure and use this plugin.
+See `eslint.config.publish.mjs` for a detailed example of how to configure and use this plugin.
 
 It includes some other pre-written rules including:
 
