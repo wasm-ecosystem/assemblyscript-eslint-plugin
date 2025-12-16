@@ -4,3 +4,4 @@ sample_cases/
 wasm-toolchain
 coverage
 reference
+.vscode/
