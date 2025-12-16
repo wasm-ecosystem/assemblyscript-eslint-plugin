@@ -10,6 +10,7 @@ import noConcatString from "./rules/noConcatString.js";
 import noSpread from "./rules/noSpread.js";
 import noUnsupportedKeyword from "./rules/noUnsupportedKeyword.js";
 import specifyType from "./rules/specifyType.js";
+import loggerInChecker from "./rules/loggerInChecker.js";
 
 export default {
   rules: {
@@ -18,5 +19,6 @@ export default {
     "no-unsupported-keyword": noUnsupportedKeyword,
     "specify-type": specifyType,
     "no-concat-string": noConcatString,
+    "logger-in-checker": loggerInChecker,
   },
 };
